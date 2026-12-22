@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Modul akademik Sistem Pemerintahan Indonesia">
+<title>Sistem Pemerintahan Indonesia | Modul Digital</title>
+<style>
+:root{--red:#b5122b;--red2:#e63950;--dark:#24131a;--ink:#2c2630;--muted:#71666b;--paper:#fff;--soft:#fff4f5;--line:#f0d9de;--gold:#f5c45e;--green:#18794e;--shadow:0 12px 35px rgba(91,17,34,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:25px}body{margin:0;background:#fff9fa;color:var(--ink);font:16px/1.75 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.sidebar{position:fixed;inset:0 auto 0 0;width:285px;background:linear-gradient(165deg,#8f0d25,#bd1833 58%,#6f0b20);color:#fff;padding:24px 18px;overflow:auto;z-index:20;box-shadow:8px 0 30px #65112420}
+.brand{display:flex;gap:12px;align-items:center;padding:4px 8px 20px;border-bottom:1px solid #ffffff35}.emblem{width:42px;height:42px;border-radius:13px;background:#fff;color:var(--red);display:grid;place-items:center;font-weight:900;font-size:19px}.brand strong{display:block;font-size:14px;line-height:1.3}.brand small{opacity:.78;font-size:11px}
+.navtitle{font-size:10px;letter-spacing:1.6px;text-transform:uppercase;opacity:.65;margin:22px 9px 8px}.nav a{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;border-radius:10px;padding:9px 10px;font-size:13px;line-height:1.35;margin:2px 0;opacity:.87;transition:.2s}.nav a:hover,.nav a.active{background:#ffffff20;opacity:1}.nav .num{font-size:10px;color:#ffd5dc;background:#ffffff18;border-radius:6px;padding:3px 5px;min-width:23px;text-align:center}
+.sidefoot{border-top:1px solid #ffffff35;margin-top:24px;padding:15px 8px;font-size:11px;opacity:.8}
+main{margin-left:285px;max-width:1200px;padding:35px clamp(22px,5vw,72px) 80px}
+.hero{position:relative;overflow:hidden;border-radius:28px;background:linear-gradient(120deg,#a50e2a,#d92946 65%,#f05b68);color:white;padding:clamp(30px,6vw,65px);box-shadow:var(--shadow);margin-bottom:30px}
+.hero:after{content:"";position:absolute;width:330px;height:330px;border:45px solid #ffffff12;border-radius:50%;right:-90px;top:-110px}
+.kicker{letter-spacing:2px;text-transform:uppercase;font-size:11px;font-weight:800;color:#ffe0e5}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.06;max-width:700px;margin:14px 0}.hero p{max-width:680px;color:#ffe8eb}.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.meta span{font-size:12px;border:1px solid #ffffff55;background:#ffffff12;border-radius:999px;padding:7px 12px}
+.toolbar{display:flex;gap:12px;align-items:center;margin:0 0 30px;flex-wrap:wrap}.search{flex:1;min-width:220px;position:relative}.search input{width:100%;padding:13px 16px 13px 42px;border:1px solid var(--line);border-radius:13px;background:white;font:inherit;outline:none}.search:before{content:"⌕";position:absolute;left:15px;top:3px;font-size:25px;color:var(--red)}.progressbox{font-size:12px;color:var(--muted);min-width:145px}.bar{height:6px;background:#f2dfe3;border-radius:9px;margin-top:5px;overflow:hidden}.bar span{display:block;height:100%;width:0;background:var(--red);transition:.3s}
+section{margin:36px 0 50px}.section-head{display:flex;align-items:flex-start;gap:14px;margin-bottom:18px}.section-no{width:42px;height:42px;flex:none;border-radius:14px;background:var(--red);color:white;display:grid;place-items:center;font-weight:800}.section-head h2{margin:0;color:#7f1025;font-size:clamp(23px,3vw,31px);line-height:1.25}.section-head p{margin:3px 0 0;color:var(--muted);font-size:13px}
+h3{color:#8f1730;margin:28px 0 8px;font-size:20px}h4{margin:18px 0 5px;color:#5b2531;font-size:16px}p{margin:9px 0}ul,ol{padding-left:24px}li{margin:5px 0}
+.card{background:white;border:1px solid var(--line);border-radius:18px;padding:21px 23px;margin:15px 0;box-shadow:0 5px 20px #5b112408}.callout{border-left:4px solid var(--red);background:var(--soft);padding:15px 18px;border-radius:0 13px 13px 0;margin:18px 0}.callout strong{color:#8f1028}.cite{font-size:12px;color:#74666c;background:#fff7f8;border:1px solid #f2dce1;padding:9px 12px;border-radius:10px;margin-top:14px}.cite a{color:#9b1730;text-decoration:none;font-weight:700}.cite a:hover{text-decoration:underline}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px}.tile{padding:17px;border-radius:15px;background:linear-gradient(145deg,#fff,#fff4f5);border:1px solid var(--line)}.tile b{display:block;color:#9d1730;margin-bottom:5px}.tile p{font-size:14px;color:#62565b;margin:0}
+table{width:100%;border-collapse:collapse;margin:15px 0;font-size:14px;background:white;border-radius:12px;overflow:hidden}th{background:#a8132d;color:white;text-align:left}th,td{padding:11px 13px;border:1px solid #f0dce0;vertical-align:top}tr:nth-child(even) td{background:#fff8f9}
+.timeline{border-left:3px solid #e8a2af;margin:20px 0 20px 12px;padding-left:22px}.era{position:relative;margin:0 0 22px}.era:before{content:"";position:absolute;left:-31px;top:7px;width:14px;height:14px;background:var(--red);border:3px solid #ffe5e9;border-radius:50%}.era strong{color:#8e1129}
+details{background:white;border:1px solid var(--line);border-radius:13px;margin:10px 0;padding:13px 16px}summary{cursor:pointer;color:#8e1129;font-weight:750}details p{margin-bottom:0}
+.quiz-item{border:1px solid var(--line);border-radius:15px;padding:17px;margin:13px 0;background:white}.quiz-item p{font-weight:650}.quiz-item label{display:block;padding:6px 8px;border-radius:8px;cursor:pointer;font-size:14px}.quiz-item label:hover{background:var(--soft)}.feedback{font-size:13px;margin-top:8px;font-weight:650}.correct{color:var(--green)}.wrong{color:#b5122b}
+button{border:0;border-radius:10px;background:var(--red);color:white;padding:11px 17px;font:700 13px inherit;cursor:pointer}button:hover{background:#8e1027}.outline{background:white;color:var(--red);border:1px solid var(--red)}.small{font-size:12px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px}
+#topBtn{position:fixed;right:20px;bottom:20px;border-radius:50%;width:45px;height:45px;box-shadow:var(--shadow);font-size:19px}
+.mobilehead{display:none}
+@media(max-width:850px){.sidebar{width:265px;transform:translateX(-100%);transition:.25s}.sidebar.open{transform:translateX(0)}main{margin-left:0;padding:18px 16px 60px}.mobilehead{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}.mobilehead button{padding:9px 13px}.hero{border-radius:20px}.section-head h2{font-size:23px}}
+@media print{.sidebar,.toolbar,.mobilehead,#topBtn,button{display:none!important}main{margin:0;padding:0}.hero{background:#fff;color:#111;border:2px solid #a8132d;box-shadow:none}.hero p,.kicker{color:#333}.card,.tile{break-inside:avoid}body{background:white}}
+</style>
+</head>
+<body>
+<aside class="sidebar" id="sidebar">
+ <div class="brand"><div class="emblem">RI</div><div><strong>MODUL PEMBELAJARAN</strong><small>Pendidikan Kewarganegaraan</small></div></div>
+ <div class="navtitle">Navigasi materi</div>
+ <nav class="nav" id="nav">
+  <a href="#orientasi"><span class="num">00</span> Orientasi & capaian</a>
+  <a href="#bab1"><span class="num">01</span> Konsep sistem pemerintahan</a>
+  <a href="#bab2"><span class="num">02</span> Sistem pemerintahan Indonesia</a>
+  <a href="#bab3"><span class="num">03</span> Periodisasi ketatanegaraan</a>
+  <a href="#bab4"><span class="num">04</span> Lembaga-lembaga negara</a>
+  <a href="#bab5"><span class="num">05</span> Hubungan antarlembaga</a>
+  <a href="#bab6"><span class="num">06</span> Sistem pemilu</a>
+  <a href="#bab7"><span class="num">07</span> Sistem kepartaian</a>
+  <a href="#bab8"><span class="num">08</span> Isu kontemporer & refleksi</a>
+  <a href="#hots"><span class="num">09</span> Soal HOTS</a>
+  <a href="#glosarium"><span class="num">10</span> Glosarium</a>
+  <a href="#referensi"><span class="num">11</span> Daftar pustaka</a>
+ </nav>
+ <div class="sidefoot">Penulis/Pengembang<br><b>Dr. Ifit Novita Sari, S. Sos., M. Pd.</b><br>PBSI FKIP Universitas Islam Malang</div>
+</aside>
+<main>
+ <div class="mobilehead"><b style="color:#97132c">SISTEM PEMERINTAHAN INDONESIA</b><button class="outline" onclick="toggleMenu()">☰ Materi</button></div>
+ <header class="hero">
+  <div class="kicker">Modul digital · Bahan ajar akademik</div>
+  <h1>Sistem Pemerintahan Indonesia</h1>
+  <p>Konstitusi, dinamika sejarah, lembaga negara, relasi kekuasaan, pemilu, dan kepartaian dalam negara demokrasi konstitusional.</p>
+  <div class="meta"><span>Merah–Putih</span><span>Materi terstruktur</span><span>Latihan HOTS</span><span>Referensi dapat ditelusuri</span></div>
+  <div style="margin-top:28px;font-size:13px;line-height:1.8"><b>Penulis/Pengembang:</b> Dr. Ifit Novita Sari, S. Sos., M. Pd.<br><b>Institusi:</b> PBSI FKIP Universitas Islam Malang</div>
+ </header>
+ <div class="toolbar">
+  <div class="search"><input id="searchInput" placeholder="Cari istilah atau topik dalam modul..." oninput="searchContent()"></div>
+  <div class="progressbox">Progres membaca <b id="pct">0%</b><div class="bar"><span id="bar"></span></div></div>
+  <button class="outline" onclick="window.print()">Cetak / PDF</button>
+ </div>
+ <section id="orientasi">
+  <div class="section-head"><div class="section-no">00</div><div><h2>Orientasi Pembelajaran</h2><p>Landasan, tujuan, dan peta konsep modul</p></div></div>
+  <div class="card"><h3>Deskripsi singkat</h3><p>Modul ini mengkaji bagaimana kekuasaan negara dibentuk, dibatasi, dijalankan, dan diawasi dalam sistem ketatanegaraan Indonesia. Pembahasan bertolak dari Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 (UUD NRI 1945), terutama setelah empat tahap perubahan konstitusi pada 1999–2002. Materi juga menguraikan perubahan praktik pemerintahan sejak kemerdekaan, pembagian kewenangan lembaga negara, serta perkembangan hukum pemilu dan kepartaian.</p>
+  <h3>Capaian pembelajaran</h3><ol><li>Menjelaskan konsep sistem pemerintahan dan karakter sistem presidensial.</li><li>Menganalisis periodisasi sistem ketatanegaraan Indonesia secara historis dan konstitusional.</li><li>Mengidentifikasi kedudukan, fungsi, dan kewenangan lembaga negara.</li><li>Menganalisis hubungan antarlembaga melalui prinsip checks and balances.</li><li>Mengevaluasi sistem pemilu dan kepartaian Indonesia berdasarkan prinsip demokrasi konstitusional.</li></ol></div>
+  <div class="callout"><strong>Catatan akademik.</strong> Istilah “sistem pemerintahan” dalam modul dipakai dalam dua arti yang berkaitan: (1) hubungan eksekutif-legislatif dalam menjalankan pemerintahan; dan (2) dalam pembahasan sejarah, konfigurasi ketatanegaraan yang dibentuk oleh konstitusi dan praktik politik pada suatu periode. Keduanya dibedakan agar periodisasi tidak menyederhanakan sejarah.</div>
+  <div class="cite">Landasan utama: UUD NRI 1945, khususnya Pasal 1, Pasal 4–24C; Asshiddiqie (2009); Huda (2019). Naskah konstitusi: <a href="https://jdih.dpr.go.id/index/uu1945" target="_blank" rel="noopener">JDIH DPR RI – UUD 1945</a>.</div>
+ </section>
+ <section id="bab1">
+  <div class="section-head"><div class="section-no">01</div><div><h2>Konsep Sistem Pemerintahan</h2><p>Pengertian, unsur, dan model hubungan kekuasaan</p></div></div>
+  <h3>1.1 Pengertian sistem pemerintahan</h3>
+  <p>Sistem pemerintahan adalah pola hubungan kelembagaan dan mekanisme konstitusional yang mengatur pembentukan, pelaksanaan, pengawasan, serta pertanggungjawaban kekuasaan pemerintahan. Dalam kajian perbandingan, perhatian utama biasanya diberikan pada hubungan kepala negara/kepala pemerintahan dengan parlemen, termasuk sumber legitimasi dan masa jabatan eksekutif.</p>
+  <p>Sistem pemerintahan tidak identik dengan bentuk negara. Bentuk negara menjawab bagaimana susunan teritorial negara (misalnya kesatuan atau federal), sedangkan bentuk pemerintahan dalam pengertian republik/monarki menjelaskan cara pengisian jabatan kepala negara. Sistem presidensial atau parlementer menguraikan hubungan eksekutif dan legislatif.</p>
+  <div class="cite">Rujukan konseptual: Budiardjo (2008), bagian lembaga politik dan kekuasaan; Asshiddiqie (2009), pembahasan sistem pemerintahan dan konstitusi. <a href="https://perpustakaan.kemlu.go.id/index.php?id=1852&p=show_detail" target="_blank">Katalog buku Budiardjo</a> · <a href="https://jdih.bpk.go.id/Dokumen/Monografi?id=C12C9B74-FF33-491F-9901-D916D92ACEC9" target="_blank">Katalog JDIH BPK buku Asshiddiqie</a>.</div>
+  <h3>1.2 Sistem presidensial</h3>
+  <p>Dalam sistem presidensial, presiden berkedudukan sebagai kepala negara sekaligus kepala pemerintahan. Presiden memperoleh mandat melalui mekanisme pemilihan yang terpisah dari parlemen, memiliki masa jabatan yang ditentukan konstitusi, dan tidak bergantung pada kepercayaan politik harian parlemen untuk tetap menjabat. Menteri diangkat dan diberhentikan oleh presiden serta bertanggung jawab kepada presiden.</p>
+  <ul><li><b>Pemisahan asal legitimasi:</b> presiden dan parlemen memperoleh mandat melalui proses pemilihan masing-masing.</li><li><b>Masa jabatan tetap:</b> pergantian pemerintahan tidak terjadi hanya karena hilangnya dukungan mayoritas parlemen.</li><li><b>Akuntabilitas konstitusional:</b> presiden tetap dapat dimintai pertanggungjawaban melalui mekanisme hukum dan konstitusi, termasuk proses pemberhentian yang diatur UUD.</li><li><b>Checks and balances:</b> kewenangan eksekutif dibatasi oleh fungsi legislasi, anggaran, pengawasan, dan kekuasaan kehakiman.</li></ul>
+  <h3>1.3 Sistem parlementer</h3>
+  <p>Dalam sistem parlementer, pemerintah dipimpin perdana menteri yang umumnya berasal dari dukungan mayoritas parlemen. Kabinet bertanggung jawab secara politik kepada parlemen. Apabila kehilangan kepercayaan, kabinet dapat mengundurkan diri atau menghadapi mekanisme pembubaran parlemen/pemilu sesuai konstitusi negara bersangkutan. Kepala negara dapat berupa raja atau presiden dengan peran yang berbeda-beda.</p>
+  <h3>1.4 Sistem semi-presidensial</h3>
+  <p>Sistem semi-presidensial menggabungkan presiden yang dipilih rakyat dengan perdana menteri dan kabinet yang bertanggung jawab kepada parlemen. Pembagian kewenangan presiden dan perdana menteri berbeda antarnegara dan sangat dipengaruhi konfigurasi politik serta ketentuan konstitusi.</p>
+  <div class="card"><h3>Perbandingan ringkas</h3><table><thead><tr><th>Aspek</th><th>Presidensial</th><th>Parlementer</th><th>Semi-presidensial</th></tr></thead><tbody><tr><td>Pemimpin pemerintahan</td><td>Presiden</td><td>Perdana menteri</td><td>Presiden dan perdana menteri</td></tr><tr><td>Ketergantungan kabinet pada parlemen</td><td>Tidak bergantung pada mosi percaya harian</td><td>Bergantung pada kepercayaan parlemen</td><td>Perdana menteri/kabinet bertanggung jawab kepada parlemen</td></tr><tr><td>Masa jabatan eksekutif</td><td>Umumnya tetap</td><td>Dapat berakhir karena hilangnya dukungan parlemen</td><td>Presiden tetap; kabinet dapat berganti</td></tr><tr><td>Relasi eksekutif-legislatif</td><td>Pemisahan kelembagaan dengan checks and balances</td><td>Fusi/ketergantungan politik</td><td>Eksekutif ganda dengan pembagian kewenangan</td></tr></tbody></table></div>
+  <div class="cite">Rujukan: Asshiddiqie (2009); Budiardjo (2008); Huda (2019). Klasifikasi ini merupakan kerangka perbandingan, bukan pengganti pembacaan konstitusi masing-masing negara.</div>
+ </section>
+ <section id="bab2">
+  <div class="section-head"><div class="section-no">02</div><div><h2>Sistem Pemerintahan Indonesia</h2><p>Presidensialisme dalam kerangka UUD NRI 1945</p></div></div>
+  <h3>2.1 Dasar konstitusional</h3>
+  <p>Indonesia adalah negara kesatuan yang berbentuk republik, kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD, serta Indonesia adalah negara hukum. Rumusan ini terdapat dalam Pasal 1 ayat (1), (2), dan (3) UUD NRI 1945. Presiden memegang kekuasaan pemerintahan menurut Pasal 4 ayat (1). Dengan demikian, desain konstitusional Indonesia adalah republik presidensial dalam negara kesatuan dan negara hukum.</p>
+  <h3>2.2 Ciri presidensial Indonesia</h3>
+  <ul><li>Presiden dan wakil presiden dipilih langsung oleh rakyat dalam satu pasangan (Pasal 6A).</li><li>Presiden memegang kekuasaan pemerintahan (Pasal 4) dan dibantu oleh menteri-menteri negara (Pasal 17).</li><li>Masa jabatan presiden dan wakil presiden lima tahun dan sesudahnya dapat dipilih kembali dalam jabatan yang sama hanya untuk satu kali masa jabatan (Pasal 7).</li><li>Presiden tidak dapat membekukan dan/atau membubarkan DPR (Pasal 7C).</li><li>Pemberhentian presiden/wakil presiden tidak dilakukan melalui mosi tidak percaya biasa, melainkan melalui prosedur konstitusional yang melibatkan DPR, MK, dan MPR (Pasal 7A–7B).</li></ul>
+  <h3>2.3 Presiden, DPR, dan pembentukan undang-undang</h3>
+  <p>Pasal 20 menempatkan DPR sebagai pemegang kekuasaan membentuk undang-undang. Setiap rancangan undang-undang dibahas oleh DPR dan presiden untuk mendapat persetujuan bersama. DPD dapat mengajukan dan ikut membahas rancangan undang-undang tertentu yang berkaitan dengan kewenangannya sebagaimana diatur Pasal 22D. Karena itu, proses legislasi Indonesia bukan monopoli satu lembaga, tetapi peran konstitusional tiap lembaga tidak sama.</p>
+  <h3>2.4 Batas dan akuntabilitas kekuasaan presiden</h3>
+  <p>Presiden menjalankan kekuasaan pemerintahan, tetapi kewenangannya dibatasi UUD dan undang-undang. DPR menjalankan fungsi legislasi, anggaran, dan pengawasan (Pasal 20A). Kekuasaan kehakiman dilaksanakan secara merdeka oleh MA beserta badan peradilan di bawahnya dan oleh MK (Pasal 24). BPK memeriksa pengelolaan dan tanggung jawab keuangan negara (Pasal 23E). Rangkaian ini memperlihatkan bahwa presidensialisme Indonesia bekerja dalam sistem pembatasan kekuasaan.</p>
+  <div class="callout"><strong>Hal yang perlu dihindari:</strong> jangan menyimpulkan bahwa “presiden dipilih langsung” berarti presiden bebas dari pengawasan parlemen. Mandat elektoral tidak menghapus kewajiban konstitusional, mekanisme persetujuan anggaran, proses legislasi, pemeriksaan keuangan, dan pengujian hukum.</div>
+  <div class="cite">Sumber primer: <a href="https://jdih.dpr.go.id/index/uu1945" target="_blank">UUD NRI 1945</a>, Pasal 1, 4, 6A, 7, 7A–7C, 17, 20, 20A, 22D, 23E, dan 24. Analisis: Asshiddiqie (2009); Huda (2019).</div>
+ </section>
+ <section id="bab3">
+  <div class="section-head"><div class="section-no">03</div><div><h2>Periodisasi Sistem Pemerintahan dan Ketatanegaraan</h2><p>Perubahan konstitusi dan praktik politik sejak 1945</p></div></div>
+  <p>Periodisasi berikut merupakan alat bantu analisis. Batas tahun tidak selalu berarti pergantian konstitusi atau sistem secara formal. Perlu dibedakan antara teks konstitusi yang berlaku, bentuk negara, dan praktik politik pemerintahan.</p>
+  <div class="timeline">
+   <div class="era"><strong>1945–1949 · UUD 1945 dan masa revolusi</strong><p>UUD 1945 disahkan pada 18 Agustus 1945. Desain awalnya menempatkan presiden sebagai pemegang kekuasaan pemerintahan. Dalam praktik, Maklumat Wakil Presiden Nomor X tanggal 16 Oktober 1945 dan perkembangan politik berikutnya memperkuat peran KNIP, sementara kabinet parlementer mulai terbentuk pada November 1945. Karena itu, praktik pemerintahan pada masa revolusi tidak sepenuhnya identik dengan rancangan presidensial dalam naskah awal UUD.</p></div>
+   <div class="era"><strong>1949–1950 · Republik Indonesia Serikat</strong><p>Konstitusi RIS berlaku sejak 27 Desember 1949. Indonesia berbentuk negara federal/serikat, dengan sistem pemerintahan parlementer. Presiden berkedudukan sebagai kepala negara, sedangkan pemerintahan sehari-hari dipimpin perdana menteri dan kabinet.</p></div>
+   <div class="era"><strong>1950–1959 · UUDS 1950</strong><p>Sejak 17 Agustus 1950, Indonesia kembali menjadi negara kesatuan dengan UUDS 1950. Sistem pemerintahan yang dijalankan adalah parlementer. Kabinet berganti dalam dinamika dukungan politik di parlemen. Pemilu 1955 memilih anggota DPR dan Konstituante, tetapi Konstituante tidak berhasil menyelesaikan tugas menyusun UUD baru.</p></div>
+   <div class="era"><strong>1959–1965 · Demokrasi Terpimpin</strong><p>Melalui Dekrit Presiden 5 Juli 1959, Presiden menyatakan pembubaran Konstituante dan memberlakukan kembali UUD 1945. Periode ini ditandai pemusatan kekuasaan politik pada presiden dan perubahan keseimbangan antarlembaga dalam praktik. Secara formal UUD 1945 berlaku, tetapi praktik politiknya tidak dapat disamakan dengan desain presidensial-demokratis yang dibatasi checks and balances.</p></div>
+   <div class="era"><strong>1966–1998 · Orde Baru</strong><p>UUD 1945 tetap menjadi konstitusi. Pemerintahan Orde Baru menekankan stabilitas politik dan pembangunan, tetapi praktik kekuasaan sangat dominan pada eksekutif. Pemilu dilaksanakan secara berkala, namun kompetisi politik, kebebasan oposisi, dan efektivitas pengawasan lembaga perwakilan memiliki keterbatasan. Periode ini berakhir dengan pengunduran diri Presiden Soeharto pada Mei 1998.</p></div>
+   <div class="era"><strong>1998–sekarang · Reformasi dan konstitusionalisme baru</strong><p>Reformasi mendorong perubahan kelembagaan dan pembatasan kekuasaan. UUD 1945 diubah empat kali pada 1999, 2000, 2001, dan 2002. Perubahan memperkuat jaminan HAM, membatasi masa jabatan presiden, memperkenalkan pemilihan presiden langsung, membentuk DPD dan MK, serta menata ulang relasi antarlembaga. Indonesia tetap presidensial, tetapi desainnya lebih kuat menekankan checks and balances.</p></div>
+  </div>
+  <div class="cite">Rujukan: UUD 1945 dan naskah konstitusi RIS/UUDS dalam dokumentasi ketatanegaraan; Huda (2019); Asshiddiqie (2009). Untuk penelusuran perubahan konstitusi, lihat <a href="https://jdih.dpr.go.id/index/uu1945" target="_blank">kompilasi UUD 1945 – DPR RI</a> dan katalog/dokumen <a href="https://mpr.go.id" target="_blank">MPR RI</a>. Catatan periodisasi bersifat sintesis historis; tanggal konstitusi dan dekrit harus dirujuk pada dokumen sejarah/konstitusi.</div>
+ </section>
+ <section id="bab4">
+  <div class="section-head"><div class="section-no">04</div><div><h2>Tinjauan Umum Lembaga-Lembaga Negara</h2><p>Kedudukan, fungsi, dan kewenangan konstitusional</p></div></div>
+  <p>Setelah perubahan UUD 1945, hubungan lembaga negara tidak lagi digambarkan sebagai hierarki sederhana dengan MPR sebagai lembaga tertinggi. UUD membagi kewenangan kepada lembaga-lembaga yang memiliki fungsi masing-masing. Istilah “lembaga negara” perlu digunakan secara cermat: ada lembaga yang kewenangannya disebut langsung dalam UUD, dan ada badan yang dibentuk berdasarkan undang-undang.</p>
+  <div class="grid">
+   <div class="tile"><b>MPR</b><p>Terdiri atas anggota DPR dan DPD. Berwenang mengubah dan menetapkan UUD, melantik presiden/wakil presiden, serta memutus usul pemberhentian menurut prosedur UUD.</p></div>
+   <div class="tile"><b>DPR</b><p>Memegang kekuasaan membentuk undang-undang serta memiliki fungsi legislasi, anggaran, dan pengawasan. Hak DPR meliputi interpelasi, angket, dan menyatakan pendapat.</p></div>
+   <div class="tile"><b>DPD</b><p>Mewakili kepentingan daerah. Dapat mengajukan, ikut membahas, dan melakukan pengawasan atas bidang-bidang tertentu sebagaimana Pasal 22D UUD.</p></div>
+   <div class="tile"><b>Presiden dan Wakil Presiden</b><p>Presiden memegang kekuasaan pemerintahan. Wakil presiden membantu presiden dan menggantikan presiden sesuai ketentuan konstitusi.</p></div>
+   <div class="tile"><b>Mahkamah Agung (MA)</b><p>Pengadilan negara tertinggi yang membawahi badan peradilan dalam lingkungan peradilan umum, agama, militer, dan tata usaha negara; berwenang menguji peraturan di bawah undang-undang terhadap undang-undang.</p></div>
+   <div class="tile"><b>Mahkamah Konstitusi (MK)</b><p>Mengadili pada tingkat pertama dan terakhir dengan putusan final untuk kewenangan konstitusional, termasuk pengujian undang-undang terhadap UUD dan perselisihan hasil pemilu.</p></div>
+   <div class="tile"><b>Komisi Yudisial (KY)</b><p>Bersifat mandiri; mengusulkan pengangkatan hakim agung dan mempunyai wewenang menjaga serta menegakkan kehormatan, keluhuran martabat, dan perilaku hakim.</p></div>
+   <div class="tile"><b>BPK</b><p>Lembaga bebas dan mandiri yang memeriksa pengelolaan dan tanggung jawab keuangan negara; hasil pemeriksaan diserahkan kepada lembaga perwakilan sesuai kewenangannya.</p></div>
+  </div>
+  <h3>4.1 Lembaga yang dibentuk berdasarkan undang-undang</h3>
+  <p>Di samping lembaga yang disebut dalam UUD, terdapat komisi dan badan yang dibentuk melalui undang-undang untuk menjalankan fungsi khusus. Contohnya KPU sebagai penyelenggara pemilu yang bersifat nasional, tetap, dan mandiri; Bawaslu yang menjalankan pengawasan pemilu; DKPP yang menangani pelanggaran kode etik penyelenggara pemilu; KPK dalam pemberantasan korupsi; Komnas HAM; Ombudsman RI; Bank Indonesia; dan Otoritas Jasa Keuangan. Kedudukan dan kewenangan setiap badan harus dibaca dari undang-undang pembentuknya, bukan diasumsikan sama dengan lembaga konstitusional.</p>
+  <h3>4.2 Catatan tentang kedudukan lembaga</h3>
+  <p>Istilah “lembaga tinggi negara” kerap dipakai dalam bahasa pengantar, tetapi analisis akademik sebaiknya menguraikan sumber kewenangan dan hubungan fungsional berdasarkan UUD atau undang-undang. Tidak semua lembaga memiliki derajat, fungsi, atau dasar pembentukan yang sama.</p>
+  <div class="cite">Sumber primer: <a href="https://jdih.dpr.go.id/index/uu1945" target="_blank">UUD NRI 1945</a>, Bab II–IX dan pasal terkait; <a href="https://www.mkri.id/peradilan/kedudukan-dan-kewenangan" target="_blank">MK – Kedudukan dan Kewenangan</a>. Sumber akademik: Asshiddiqie (2009); Huda (2019).</div>
+ </section>
+ <section id="bab5">
+  <div class="section-head"><div class="section-no">05</div><div><h2>Hubungan Antarlembaga Negara</h2><p>Koordinasi, pembatasan, dan pengawasan kekuasaan</p></div></div>
+  <h3>5.1 Prinsip checks and balances</h3>
+  <p>Checks and balances adalah mekanisme agar kekuasaan tidak terkonsentrasi pada satu organ. Setiap lembaga menjalankan kewenangan yang diberikan konstitusi dan, dalam batas tertentu, dapat mengawasi atau mengimbangi tindakan lembaga lain. Prinsip ini bukan berarti semua lembaga memiliki kewenangan yang sama, melainkan terdapat pembagian fungsi dan mekanisme koreksi.</p>
+  <h3>5.2 Relasi dalam pembentukan undang-undang</h3>
+  <p>DPR memegang kekuasaan membentuk undang-undang. RUU dibahas bersama presiden untuk memperoleh persetujuan bersama. DPD memiliki hak konstitusional pada bidang tertentu, terutama otonomi daerah, hubungan pusat-daerah, pembentukan/pemekaran/penggabungan daerah, pengelolaan sumber daya alam dan sumber daya ekonomi lainnya, serta perimbangan keuangan pusat dan daerah. Kewenangan DPD dalam legislasi tidak identik dengan kewenangan DPR.</p>
+  <h3>5.3 Relasi dalam pengawasan keuangan negara</h3>
+  <p>BPK memeriksa pengelolaan dan tanggung jawab keuangan negara. Hasil pemeriksaan diserahkan kepada DPR, DPD, dan DPRD sesuai kewenangannya. Lembaga perwakilan menggunakan hasil pemeriksaan tersebut dalam fungsi pengawasan dan pembahasan tindak lanjut. Pemeriksaan BPK tidak sama dengan penetapan kebijakan anggaran; keduanya merupakan fungsi yang berbeda.</p>
+  <h3>5.4 Relasi dalam kekuasaan kehakiman</h3>
+  <p>MA dan MK sama-sama pelaku kekuasaan kehakiman, tetapi memiliki kompetensi berbeda. MA mengadili perkara kasasi dan menguji peraturan di bawah undang-undang terhadap undang-undang. MK menguji undang-undang terhadap UUD, memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan UUD, memutus pembubaran partai politik, dan memutus perselisihan hasil pemilu. MK juga wajib memberi putusan atas pendapat DPR mengenai dugaan pelanggaran oleh presiden/wakil presiden menurut UUD.</p>
+  <h3>5.5 Prosedur pemberhentian presiden/wakil presiden</h3>
+  <p>Prosedur konstitusional dimulai dari pendapat DPR bahwa presiden/wakil presiden diduga melakukan pelanggaran sebagaimana Pasal 7A atau tidak lagi memenuhi syarat. MK memeriksa, mengadili, dan memutus pendapat DPR tersebut. Apabila MK membenarkan pendapat DPR, DPR meneruskan usul kepada MPR untuk diputus dalam sidang sesuai ketentuan Pasal 7B. Dengan demikian, proses tersebut melibatkan mekanisme politik dan hukum sekaligus.</p>
+  <div class="callout"><strong>Analisis:</strong> checks and balances dapat memperlambat keputusan karena memerlukan persetujuan atau pemeriksaan lintas lembaga. Namun, proses itu merupakan biaya institusional yang sengaja diterima untuk mencegah penyalahgunaan kekuasaan dan memperkuat legitimasi keputusan.</div>
+  <div class="cite">Sumber primer: UUD NRI 1945 Pasal 7A–7B, 20, 20A, 22D, 23E–23G, dan 24–24C; <a href="https://www.mkri.id/peradilan/kedudukan-dan-kewenangan" target="_blank">kewenangan MK</a>. Analisis: Asshiddiqie (2009); Huda (2019).</div>
+ </section>
+ <section id="bab6">
+  <div class="section-head"><div class="section-no">06</div><div><h2>Sistem Pemilihan Umum Indonesia</h2><p>Asas, jenis pemilu, sistem perwakilan, dan perkembangan hukum</p></div></div>
+  <h3>6.1 Pengertian dan asas pemilu</h3>
+  <p>Pemilihan umum merupakan sarana pelaksanaan kedaulatan rakyat untuk memilih wakil rakyat dan pemimpin pemerintahan melalui mekanisme yang diatur konstitusi dan undang-undang. UUD Pasal 22E menetapkan pemilu dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun. Pemilu diselenggarakan untuk memilih anggota DPR, DPD, presiden/wakil presiden, dan DPRD.</p>
+  <h3>6.2 Jenis pemilihan</h3>
+  <ul><li><b>Pemilu DPR dan DPRD:</b> memilih anggota lembaga perwakilan politik.</li><li><b>Pemilu DPD:</b> memilih perseorangan yang mewakili daerah, bukan calon dari daftar partai politik.</li><li><b>Pemilu presiden/wakil presiden:</b> memilih pasangan calon presiden dan wakil presiden.</li><li><b>Pemilihan kepala daerah:</b> memilih gubernur, bupati, dan wali kota menurut kerangka hukum pemilihan kepala daerah. Pilkada perlu dibedakan dari pemilu nasional dalam pembahasan teknis dan rezim undang-undangnya, walaupun keduanya merupakan mekanisme demokrasi elektoral.</li></ul>
+  <h3>6.3 Sistem pemilu legislatif</h3>
+  <p>Untuk pemilihan anggota DPR dan DPRD, Indonesia menggunakan sistem proporsional dengan daftar calon terbuka. Pemilih dapat memberikan suara kepada partai politik dan/atau calon anggota legislatif sesuai ketentuan surat suara. Penentuan calon terpilih berkaitan dengan perolehan suara calon dan alokasi kursi partai pada daerah pemilihan. Rincian teknis harus dibaca bersama UU Pemilu beserta perubahannya dan putusan MK yang relevan.</p>
+  <p>Pemilihan anggota DPD berbeda: calon maju sebagai perseorangan dalam daerah pemilihan provinsi yang memilih lebih dari satu anggota. Karena itu, DPD tidak tepat disebut dipilih melalui daftar partai proporsional terbuka. Sistem pencalonan dan penentuan calon terpilih diatur tersendiri dalam UU Pemilu.</p>
+  <h3>6.4 Penyelenggara dan pengawasan pemilu</h3>
+  <ul><li><b>KPU:</b> menyelenggarakan pemilu secara nasional, tetap, dan mandiri.</li><li><b>Bawaslu:</b> mengawasi penyelenggaraan pemilu dan menangani pelanggaran/sengketa sesuai kewenangannya.</li><li><b>DKPP:</b> menangani pelanggaran kode etik penyelenggara pemilu.</li><li><b>Mahkamah Konstitusi:</b> memutus perselisihan hasil pemilu menurut kewenangan konstitusionalnya.</li></ul>
+  <h3>6.5 Perkembangan penting hukum pemilu pasca-2024</h3>
+  <div class="card"><h4>Putusan MK Nomor 116/PUU-XXI/2023</h4><p>MK menyatakan ketentuan ambang batas parlemen 4% tetap berlaku untuk Pemilu DPR 2024, tetapi konstitusional bersyarat untuk Pemilu DPR 2029 dan pemilu berikutnya sepanjang norma dan besaran ambang batas diubah dengan berpedoman pada persyaratan yang ditetapkan dalam putusan. Karena itu, angka 4% tidak boleh diajarkan sebagai ketentuan yang pasti dan tidak berubah untuk semua pemilu mendatang.</p><p class="small"><a href="https://www.mkri.id/berita/aturan-ambang-batas-parlemen-empat-persen-konstitusional-bersyarat-untuk-pemilu-2029-dan-pemilu-berikutnya-20080" target="_blank">Baca penjelasan resmi MK</a>.</p></div>
+  <div class="card"><h4>Putusan MK Nomor 135/PUU-XXII/2024</h4><p>Putusan 26 Juni 2025 memaknai keserentakan pemungutan suara ke depan dengan memisahkan pemilu nasional—DPR, DPD, presiden/wakil presiden—dari pemilu lokal/daerah—DPRD provinsi/kabupaten/kota dan kepala daerah. Jarak pelaksanaan pemilu lokal ditetapkan paling singkat dua tahun atau paling lama dua tahun enam bulan setelah pelantikan anggota DPR/DPD atau presiden/wakil presiden. Putusan ini penting untuk menjelaskan desain pemilu mulai 2029. Implementasi teknis tetap perlu mengikuti perubahan undang-undang dan aturan penyelenggara yang berlaku pada saat pemilu dilaksanakan.</p><p class="small"><a href="https://www.mkri.id/berita/pemilu-nasional-dan-pemilu-lokaldiselenggarakan-terpisah-mulai-2029-23414" target="_blank">Baca penjelasan resmi MK</a>.</p></div>
+  <h3>6.6 Kerangka hukum utama</h3>
+  <p>Rujukan utama pemilu adalah UUD NRI 1945 Pasal 22E; UU Nomor 7 Tahun 2017 tentang Pemilihan Umum beserta perubahan melalui UU Nomor 7 Tahun 2023; peraturan KPU/Bawaslu yang relevan; serta putusan MK yang memaknai norma undang-undang. Untuk pemilihan kepala daerah, periksa pula UU Pilkada beserta perubahannya dan putusan pengadilan yang relevan. Status peraturan perlu diperiksa kembali di JDIH karena dapat berubah.</p>
+  <div class="cite">Sumber primer: <a href="https://peraturan.bpk.go.id/Details/37644/uu-no-7-tahun-2017" target="_blank">UU 7/2017 – BPK</a>; <a href="https://peraturan.bpk.go.id/Details/249312/uu-no-7-tahun-2023-penetapan-peraturan-pemerintah-pengganti-undang-undang-nomor" target="_blank">UU 7/2023 – BPK</a>; <a href="https://www.mkri.id/perkara/persidangan/putusan?search=116%2FPUU-XXI%2F2023" target="_blank">Putusan 116/2023</a>; <a href="https://www.mkri.id/perkara/persidangan/putusan?search=135" target="_blank">Putusan 135/2024</a>. Status dan konsolidasi hukum diperiksa kembali sebelum digunakan sebagai dasar tindakan hukum.</div>
+ </section>
+ <section id="bab7">
+  <div class="section-head"><div class="section-no">07</div><div><h2>Sistem Kepartaian Indonesia</h2><p>Partai politik, fungsi, dan pola multipartai</p></div></div>
+  <h3>7.1 Pengertian dan fungsi partai politik</h3>
+  <p>Partai politik adalah organisasi yang dibentuk secara sukarela oleh warga negara Indonesia atas dasar kesamaan kehendak dan cita-cita untuk memperjuangkan kepentingan politik anggota, masyarakat, bangsa, dan negara serta memelihara keutuhan NKRI berdasarkan Pancasila dan UUD 1945. Definisi hukum dan persyaratan partai diatur dalam UU Partai Politik.</p>
+  <p>Dalam sistem demokrasi, partai politik menjalankan fungsi artikulasi dan agregasi kepentingan, pendidikan politik, rekrutmen dan kaderisasi politik, komunikasi politik, serta pengusulan calon dalam pemilihan sesuai ketentuan. Fungsi tersebut menjembatani masyarakat dengan lembaga pemerintahan.</p>
+  <h3>7.2 Sistem multipartai</h3>
+  <p>Indonesia menganut sistem multipartai, yaitu terdapat lebih dari dua partai yang berkompetisi dan berpeluang memperoleh representasi. Sistem multipartai dapat memperluas representasi keragaman sosial dan politik, tetapi juga dapat membuat pembentukan koalisi pemerintahan dan pengambilan keputusan menjadi kompleks. Banyaknya partai di parlemen tidak otomatis menunjukkan kualitas demokrasi; kualitas kompetisi, integritas pemilu, kebebasan sipil, akuntabilitas, dan efektivitas perwakilan juga menentukan.</p>
+  <h3>7.3 Koalisi dalam sistem presidensial multipartai</h3>
+  <p>Dalam presidensialisme multipartai, presiden dapat membangun koalisi dengan partai-partai di parlemen untuk mendukung agenda legislasi dan anggaran. Koalisi dapat membantu stabilitas pemerintahan, tetapi berpotensi mengaburkan batas antara partai pemerintah dan oposisi apabila kontrol politik tidak berjalan. Pengawasan DPR tetap merupakan fungsi konstitusional meskipun partai anggota DPR mendukung pemerintah.</p>
+  <h3>7.4 Regulasi partai politik</h3>
+  <p>Kerangka hukum utama partai politik adalah UU Nomor 2 Tahun 2008 tentang Partai Politik sebagaimana diubah dengan UU Nomor 2 Tahun 2011. Materinya meliputi pembentukan, asas dan ciri, tujuan dan fungsi, hak dan kewajiban, keanggotaan, kepengurusan, keuangan, pendidikan politik, penyelesaian perselisihan, serta pembubaran partai. Untuk persyaratan peserta pemilu, rujuk pula UU Pemilu dan peraturan KPU yang berlaku.</p>
+  <div class="cite">Sumber primer: <a href="https://peraturan.bpk.go.id/Details/38859/uu-no-2-tahun-2008" target="_blank">UU 2/2008</a> dan <a href="https://peraturan.bpk.go.id/Details/39131/uu-no-2-tahun-2011" target="_blank">UU 2/2011</a>. Rujukan akademik: Budiardjo (2008), pembahasan partai politik dan kelompok kepentingan; Huda (2019).</div>
+ </section>
+ <section id="bab8">
+  <div class="section-head"><div class="section-no">08</div><div><h2>Isu Kontemporer dan Refleksi Kritis</h2><p>Tantangan konsolidasi demokrasi konstitusional</p></div></div>
+  <h3>8.1 Keseimbangan stabilitas dan akuntabilitas</h3>
+  <p>Pemerintahan yang efektif memerlukan kemampuan mengambil keputusan, tetapi efektivitas tidak boleh diukur hanya dari kecepatan. Transparansi, partisipasi, pengawasan, kepastian hukum, dan perlindungan hak warga negara merupakan bagian dari kualitas pemerintahan demokratis.</p>
+  <h3>8.2 Representasi dan keterwakilan</h3>
+  <p>Sistem pemilu perlu menyeimbangkan keterwakilan kelompok masyarakat, hubungan wakil dengan pemilih, kesederhanaan sistem, dan kemampuan membentuk pemerintahan. Perdebatan tentang ambang batas parlemen, daerah pemilihan, pencalonan perempuan, serta metode konversi suara menjadi kursi harus dianalisis berdasarkan prinsip konstitusi dan bukti empiris, bukan hanya preferensi politik.</p>
+  <h3>8.3 Independensi penyelenggara dan peradilan</h3>
+  <p>KPU, Bawaslu, DKPP, MA, dan MK memiliki fungsi berbeda yang mendukung integritas pemilu dan negara hukum. Independensi lembaga harus disertai akuntabilitas, transparansi prosedur, alasan putusan yang dapat diuji, serta kepatuhan terhadap hukum.</p>
+  <h3>8.4 Literasi konstitusi warga negara</h3>
+  <p>Warga negara tidak hanya berperan sebagai pemilih, tetapi juga sebagai pengawas publik. Literasi konstitusi membantu masyarakat membedakan kewenangan lembaga, memeriksa informasi politik, memahami putusan pengadilan, serta menilai kebijakan berdasarkan konstitusi dan kepentingan umum.</p>
+  <div class="callout"><strong>Pertanyaan reflektif:</strong> Apakah sistem pemerintahan dapat disebut demokratis hanya karena pemilu diselenggarakan secara berkala? Jelaskan dengan mengaitkan kebebasan politik, akuntabilitas lembaga, supremasi hukum, dan perlindungan hak warga negara.</div>
+  <div class="cite">Rujukan: UUD NRI 1945; Budiardjo (2008); Asshiddiqie (2009); putusan MK terkait pemilu. Untuk isu aktual, gunakan putusan dan regulasi terbaru yang tersedia pada situs resmi lembaga terkait.</div>
+ </section>
+ <section id="hots">
+  <div class="section-head"><div class="section-no">09</div><div><h2>Soal HOTS untuk Pendalaman Materi</h2><p>Analisis, evaluasi, dan kreasi — bukan sekadar mengingat</p></div></div>
+  <div class="callout"><strong>Petunjuk:</strong> Jawablah dengan argumentasi berbasis konsep, pasal UUD, peraturan, putusan pengadilan, atau data yang dapat diverifikasi. Cantumkan sumber dan bedakan fakta, norma, serta pendapat.</div>
+  <h3>A. Analisis (C4)</h3>
+  <ol>
+   <li>Indonesia menganut sistem presidensial, tetapi presiden sering membangun koalisi partai politik di parlemen. Analisis bagaimana koalisi tersebut dapat memperkuat efektivitas pemerintahan sekaligus berpotensi melemahkan fungsi pengawasan DPR.</li>
+   <li>Bandingkan praktik pemerintahan pada masa UUDS 1950 dengan desain presidensial setelah perubahan UUD 1945. Analisis bagaimana sumber legitimasi kabinet dan hubungan eksekutif-legislatif memengaruhi stabilitas pemerintahan.</li>
+   <li>Analisis mengapa perubahan UUD 1945 pada 1999–2002 mengubah posisi MPR dan memperkuat mekanisme checks and balances. Gunakan minimal tiga ketentuan pasal sebagai bukti.</li>
+   <li>Jelaskan perbedaan kewenangan DPR dan DPD dalam pembentukan undang-undang. Analisis dampaknya terhadap representasi kepentingan daerah dalam proses legislasi.</li>
+   <li>Suatu kebijakan pemerintah diduga melanggar undang-undang, sedangkan sebuah undang-undang diduga bertentangan dengan UUD. Analisis lembaga peradilan mana yang berwenang memeriksa masing-masing persoalan dan jelaskan dasar kewenangannya.</li>
+  </ol>
+  <h3>B. Evaluasi (C5)</h3>
+  <ol start="6">
+   <li>Evaluasilah pernyataan: “Karena presiden dipilih langsung oleh rakyat, pengawasan DPR terhadap presiden seharusnya dibatasi.” Gunakan prinsip kedaulatan rakyat dan checks and balances.</li>
+   <li>Apakah sistem proporsional daftar terbuka selalu menghasilkan wakil rakyat yang lebih akuntabel kepada pemilih? Evaluasi kelebihan dan kelemahannya dengan mempertimbangkan kompetisi internal partai, biaya kampanye, dan keterwakilan.</li>
+   <li>Evaluasi penggunaan parliamentary threshold sebagai instrumen penyederhanaan partai. Kaitkan jawaban dengan Putusan MK Nomor 116/PUU-XXI/2023 dan prinsip keadilan representasi.</li>
+   <li>Apakah banyaknya partai politik selalu memperkuat demokrasi? Berikan penilaian dengan indikator representasi, efektivitas pemerintahan, akuntabilitas, dan kualitas kompetisi.</li>
+   <li>Nilailah pentingnya pemisahan pemilu nasional dan lokal berdasarkan Putusan MK Nomor 135/PUU-XXII/2024. Apa potensi manfaat dan tantangan implementasinya?</li>
+  </ol>
+  <h3>C. Kreasi/Pemecahan Masalah (C6)</h3>
+  <ol start="11">
+   <li>Rancang model pengawasan DPR terhadap pemerintah yang tetap efektif ketika mayoritas kursi DPR berasal dari partai pendukung presiden. Sertakan mekanisme, aktor, dan indikator keberhasilan.</li>
+   <li>Susun rekomendasi perbaikan pendidikan politik bagi pemilih pemula agar mampu memeriksa rekam jejak calon dan informasi kampanye. Rekomendasi harus realistis dan dapat diukur.</li>
+   <li>Anda menjadi anggota tim penyusun kebijakan pemilu. Buat kriteria untuk menilai apakah perubahan ambang batas parlemen adil bagi partai kecil sekaligus menjaga efektivitas parlemen. Jelaskan data yang diperlukan.</li>
+   <li>Buat peta relasi antarlembaga untuk satu kasus hipotetis: dugaan penyalahgunaan anggaran negara oleh pejabat eksekutif. Tunjukkan peran BPK, DPR, aparat penegak hukum, dan pengadilan tanpa mencampuradukkan kewenangannya.</li>
+   <li>Rancang rubrik evaluasi kualitas sistem pemerintahan Indonesia yang mencakup efektivitas, akuntabilitas, partisipasi, supremasi hukum, dan perlindungan hak warga negara. Berikan bobot dan alasan akademiknya.</li>
+  </ol>
+  <h3>D. Studi kasus diskusi kelompok</h3>
+  <div class="card"><h4>Kasus 1 — Koalisi besar dan pengawasan</h4><p>Mayoritas fraksi DPR mendukung agenda pemerintah sehingga rapat pengawasan jarang menghasilkan rekomendasi kritis. Kelompok diminta memetakan masalah, dasar konstitusional fungsi pengawasan, dan strategi memperkuat akuntabilitas.</p></div>
+  <div class="card"><h4>Kasus 2 — Sengketa kewenangan pusat dan daerah</h4><p>Pemerintah pusat menerbitkan kebijakan pengelolaan sumber daya yang berdampak pada daerah. Analisis ruang peran DPD, DPR, pemerintah, dan mekanisme pengujian hukum yang tersedia.</p></div>
+  <div class="card"><h4>Kasus 3 — Integritas penyelenggara pemilu</h4><p>Seorang penyelenggara pemilu diduga melanggar kode etik. Bedakan proses etik, administrasi, pidana, dan sengketa hasil; tentukan lembaga yang relevan dan batas kewenangannya.</p></div>
+  <div class="card"><h4>Kasus 4 — Representasi partai kecil</h4><p>Partai memperoleh suara signifikan di beberapa daerah tetapi tidak memenuhi ambang batas nasional untuk DPR. Diskusikan konsekuensi representasi dan alternatif desain yang sesuai konstitusi.</p></div>
+  <div class="card"><h4>Kasus 5 — Pemilu nasional dan lokal</h4><p>Daerah sedang mempersiapkan pemilu setelah putusan MK yang memisahkan pemilu nasional dan lokal. Buat daftar perubahan perencanaan, pendidikan pemilih, anggaran, dan koordinasi penyelenggara yang perlu dipertimbangkan.</p></div>
+  <div class="card"><h4>Kasus 6 — Proses pemberhentian presiden</h4><p>DPR menyatakan terdapat dugaan pelanggaran oleh presiden. Buat diagram tahapan konstitusional dari DPR, MK, hingga MPR dan jelaskan mengapa mekanisme itu menggabungkan pertimbangan hukum dan politik.</p></div>
+  <h3>E. Rubrik penilaian jawaban</h3>
+  <table><thead><tr><th>Aspek</th><th>Bobot</th><th>Indikator</th></tr></thead><tbody><tr><td>Ketepatan konsep</td><td>25%</td><td>Konsep dan istilah ketatanegaraan digunakan secara tepat.</td></tr><tr><td>Penggunaan sumber</td><td>25%</td><td>Menggunakan pasal, peraturan, putusan, atau buku akademik yang dapat ditelusuri.</td></tr><tr><td>Kedalaman analisis</td><td>25%</td><td>Menghubungkan sebab-akibat, membandingkan alternatif, dan menguji argumen.</td></tr><tr><td>Solusi dan argumentasi</td><td>15%</td><td>Rekomendasi logis, realistis, dan sesuai kewenangan lembaga.</td></tr><tr><td>Sistematika dan etika akademik</td><td>10%</td><td>Jawaban runtut, bahasa akademik, dan sitasi konsisten.</td></tr></tbody></table>
+ </section>
+ <section id="glosarium">
+  <div class="section-head"><div class="section-no">10</div><div><h2>Glosarium</h2><p>Istilah kunci dalam sistem ketatanegaraan</p></div></div>
+  <div class="grid">
+   <div class="tile"><b>Konstitusi</b><p>Hukum dasar yang mengatur organisasi kekuasaan negara dan hubungan negara dengan warga.</p></div>
+   <div class="tile"><b>Presidensialisme</b><p>Sistem pemerintahan dengan presiden sebagai kepala pemerintahan yang masa jabatannya ditentukan konstitusi.</p></div>
+   <div class="tile"><b>Checks and balances</b><p>Mekanisme saling mengawasi dan mengimbangi antarcabang kekuasaan.</p></div>
+   <div class="tile"><b>Legitimasi</b><p>Dasar penerimaan atau pengakuan atas keabsahan kekuasaan.</p></div>
+   <div class="tile"><b>Proporsional</b><p>Sistem pemilu yang mengalokasikan kursi dengan mempertimbangkan proporsi suara.</p></div>
+   <div class="tile"><b>Daftar terbuka</b><p>Pemilih dapat memengaruhi pilihan calon dalam daftar partai sesuai ketentuan pemilu.</p></div>
+   <div class="tile"><b>Parliamentary threshold</b><p>Ambang batas suara untuk partai agar diikutsertakan dalam penentuan kursi parlemen tertentu.</p></div>
+   <div class="tile"><b>Judicial review</b><p>Pengujian norma peraturan oleh lembaga peradilan sesuai kewenangan yang diberikan.</p></div>
+   <div class="tile"><b>Multipartai</b><p>Sistem kepartaian dengan lebih dari dua partai yang berkompetisi.</p></div>
+  </div>
+ </section>
+ <section id="referensi">
+  <div class="section-head"><div class="section-no">11</div><div><h2>Daftar Pustaka dan Sumber Resmi</h2><p>Rujukan primer dan buku akademik yang dapat ditelusuri</p></div></div>
+  <h3>A. Peraturan dan dokumen resmi</h3>
+  <ol>
+   <li>Republik Indonesia. <i>Undang-Undang Dasar Negara Republik Indonesia Tahun 1945</i> (naskah hasil perubahan). <a href="https://jdih.dpr.go.id/index/uu1945" target="_blank">JDIH DPR RI</a>.</li>
+   <li>Republik Indonesia. 2017. <i>Undang-Undang Nomor 7 Tahun 2017 tentang Pemilihan Umum</i>. <a href="https://peraturan.bpk.go.id/Details/37644/uu-no-7-tahun-2017" target="_blank">Database Peraturan BPK RI</a>.</li>
+   <li>Republik Indonesia. 2023. <i>Undang-Undang Nomor 7 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2022 tentang Perubahan atas UU Nomor 7 Tahun 2017 tentang Pemilihan Umum Menjadi Undang-Undang</i>. <a href="https://peraturan.bpk.go.id/Details/249312/uu-no-7-tahun-2023-penetapan-peraturan-pemerintah-pengganti-undang-undang-nomor" target="_blank">Database Peraturan BPK RI</a>.</li>
+   <li>Republik Indonesia. 2008. <i>Undang-Undang Nomor 2 Tahun 2008 tentang Partai Politik</i>. <a href="https://peraturan.bpk.go.id/Details/38859/uu-no-2-tahun-2008" target="_blank">Database Peraturan BPK RI</a>.</li>
+   <li>Republik Indonesia. 2011. <i>Undang-Undang Nomor 2 Tahun 2011 tentang Perubahan atas UU Nomor 2 Tahun 2008 tentang Partai Politik</i>. <a href="https://peraturan.bpk.go.id/Details/39131/uu-no-2-tahun-2011" target="_blank">Database Peraturan BPK RI</a>.</li>
+   <li>Mahkamah Konstitusi Republik Indonesia. 2024. <i>Putusan Nomor 116/PUU-XXI/2023</i>, pengujian ketentuan ambang batas parlemen. <a href="https://www.mkri.id/perkara/persidangan/putusan?search=116%2FPUU-XXI%2F2023" target="_blank">Direktori Putusan MK</a>.</li>
+   <li>Mahkamah Konstitusi Republik Indonesia. 2025. <i>Putusan Nomor 135/PUU-XXII/2024</i>, pengujian ketentuan keserentakan pemilu. <a href="https://www.mkri.id/perkara/persidangan/putusan?search=135" target="_blank">Direktori Putusan MK</a>.</li>
+  </ol>
+  <h3>B. Buku akademik</h3>
+  <ol>
+   <li>Asshiddiqie, Jimly. 2009. <i>Pengantar Ilmu Hukum Tata Negara</i>. Jakarta: Rajawali Pers. ISBN 978-979-769-210-0. Rekam katalog: <a href="https://perpus.mpr.go.id/opac/detail/6466" target="_blank">Perpustakaan MPR RI</a>; <a href="https://jdih.bpk.go.id/Dokumen/Monografi?id=C12C9B74-FF33-491F-9901-D916D92ACEC9" target="_blank">JDIH BPK RI</a>.</li>
+   <li>Budiardjo, Miriam. 2008. <i>Dasar-Dasar Ilmu Politik</i>. Edisi Revisi. Jakarta: Gramedia Pustaka Utama. ISBN 978-979-22-3494-7. Rekam katalog: <a href="https://simpus.mkri.id/opac/detail/7424" target="_blank">Perpustakaan Mahkamah Konstitusi</a>; <a href="https://perpustakaan.kemlu.go.id/index.php?id=1852&p=show_detail" target="_blank">Perpustakaan Kementerian Luar Negeri</a>.</li>
+   <li>Huda, Ni’matul. 2019. <i>Hukum Tata Negara Indonesia</i>. Edisi Revisi, Cetakan ke-13. Depok: Rajawali Pers. ISBN 978-979-769-012-1. Rekam katalog: <a href="https://perpus.mpr.go.id/opac/detail/12472" target="_blank">Perpustakaan MPR RI</a>.</li>
+  </ol>
+  <div class="callout"><strong>Catatan penggunaan referensi:</strong> Identitas buku di atas dicocokkan dengan katalog perpustakaan lembaga negara dan/atau data penerbit. Tahun/edisi dapat berbeda pada cetakan lain; gunakan edisi yang benar-benar diakses dan sesuaikan sitasi dalam tugas mahasiswa. Tautan peraturan menunjukkan halaman metadata/dokumen, bukan jaminan bahwa teks asli sudah terkonsolidasi dengan seluruh putusan terbaru.</div>
+  <h3>C. Portal resmi untuk pemutakhiran</h3>
+  <ul><li><a href="https://peraturan.bpk.go.id" target="_blank">Database Peraturan BPK RI</a> — status dan riwayat peraturan.</li><li><a href="https://jdih.dpr.go.id" target="_blank">JDIH DPR RI</a> — dokumen konstitusi dan legislasi.</li><li><a href="https://www.mkri.id" target="_blank">Mahkamah Konstitusi RI</a> — putusan dan kewenangan MK.</li><li><a href="https://www.kpu.go.id" target="_blank">KPU RI</a> — regulasi dan informasi penyelenggaraan pemilu.</li><li><a href="https://www.bawaslu.go.id" target="_blank">Bawaslu RI</a> — pengawasan dan penanganan pelanggaran pemilu.</li><li><a href="https://www.mpr.go.id" target="_blank">MPR RI</a> — dokumen dan informasi kelembagaan.</li></ul>
+ </section>
+ <footer><b>Sistem Pemerintahan Indonesia</b><br>Penulis/Pengembang: Dr. Ifit Novita Sari, S. Sos., M. Pd. · PBSI FKIP Universitas Islam Malang<br><span class="small">Bahan ajar akademik. Pembaruan status hukum dan peraturan perlu dilakukan dengan memeriksa sumber resmi sebelum digunakan untuk keperluan hukum atau penelitian mutakhir.</span></footer>
+</main>
+<button id="topBtn" title="Kembali ke atas" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script>
+function toggleMenu(){document.getElementById('sidebar').classList.toggle('open')}
+const links=[...document.querySelectorAll('#nav a')], sections=links.map(a=>document.querySelector(a.getAttribute('href')));
+function updateProgress(){let max=document.documentElement.scrollHeight-innerHeight;let p=max>0?Math.round(scrollY/max*100):0;document.getElementById('pct').textContent=p+'%';document.getElementById('bar').style.width=p+'%'}
+window.addEventListener('scroll',()=>{updateProgress();let current='';sections.forEach(s=>{if(s&&scrollY>=s.offsetTop-150)current=s.id});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+current))});
+links.forEach(a=>a.addEventListener('click',()=>{if(innerWidth<=850)document.getElementById('sidebar').classList.remove('open')}));
+function searchContent(){let q=document.getElementById('searchInput').value.toLowerCase().trim();document.querySelectorAll('main section').forEach(sec=>{if(!q){sec.style.display='';return}sec.style.display=sec.innerText.toLowerCase().includes(q)?'':'none'})}
+updateProgress();
+</script>
+</body>
+</html>
